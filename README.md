@@ -128,6 +128,8 @@ On a phone: tap the card to flip it, swipe to change cards, and use the bottom b
 
 To run on a different port, set `PERDISCO_PORT` (e.g. `PERDISCO_PORT=8007 ./start.sh`).
 
+To listen only on this machine, set `PERDISCO_HOST=127.0.0.1` (the default `0.0.0.0` makes the app reachable from other devices on your network).
+
 To serve HTTPS, point `PERDISCO_TLS_CERT` and `PERDISCO_TLS_KEY` at a PEM certificate and key (e.g. in `local.env`). With both unset the app serves plain HTTP. `tools/make_tls_cert.sh` makes a self-signed pair for this host.
 
 ## Your Data

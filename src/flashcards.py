@@ -121,5 +121,5 @@ def _ssl_context():
 if __name__ == "__main__":
     ssl_context = _ssl_context()
     print(f"[perdisco] serving {'https' if ssl_context else 'http'}")
-    app.run(host="0.0.0.0", port=int(os.environ.get("PERDISCO_PORT", "8006")), debug=True,
+    app.run(host=os.environ.get("PERDISCO_HOST", "0.0.0.0"), port=int(os.environ.get("PERDISCO_PORT", "8006")), debug=True,
             ssl_context=ssl_context)
